@@ -1,0 +1,78 @@
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <!-- Brand & About -->
+            <div class="footer-col brand-col">
+                <a routerLink="/" class="logo">
+                    <lucide-icon [name]="Car" [size]="32"></lucide-icon>
+                    <span>Tejas<span>CarCare</span></span>
+                </a>
+                <p class="brand-desc">
+                    Professional car care services in Pune. We treat every car like our own with transparency, quality,
+                    and care.
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><lucide-icon [name]="Facebook" [size]="20"></lucide-icon></a>
+                    <a href="#" class="social-link"><lucide-icon [name]="Twitter" [size]="20"></lucide-icon></a>
+                    <a href="#" class="social-link"><lucide-icon [name]="Instagram" [size]="20"></lucide-icon></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a routerLink="/"><lucide-icon [name]="ArrowRight" [size]="14"></lucide-icon> Home</a></li>
+                    <li><a routerLink="/about"><lucide-icon [name]="ArrowRight" [size]="14"></lucide-icon> About Us</a>
+                    </li>
+                    <li><a routerLink="/services"><lucide-icon [name]="ArrowRight" [size]="14"></lucide-icon> Our
+                            Services</a></li>
+                    <li><a routerLink="/contact"><lucide-icon [name]="ArrowRight" [size]="14"></lucide-icon> Contact
+                            Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div class="footer-col">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a routerLink="/services"><lucide-icon [name]="ArrowRight" [size]="14"></lucide-icon> General
+                            Service</a></li>
+                    <li><a routerLink="/services"><lucide-icon [name]="ArrowRight" [size]="14"></lucide-icon> Engine
+                            Diagnostics</a></li>
+                    <li><a routerLink="/services"><lucide-icon [name]="ArrowRight" [size]="14"></lucide-icon> AC
+                            Repair</a></li>
+                    <li><a routerLink="/services"><lucide-icon [name]="ArrowRight" [size]="14"></lucide-icon> Brake &
+                            Clutch</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="footer-col contact-col">
+                <h3>Get In Touch</h3>
+                <ul class="contact-items">
+                    <li>
+                        <lucide-icon [name]="MapPin" [size]="18"></lucide-icon>
+                        <span>Plot No. 45, Sector 2, PCMC, Pune, MH 411033</span>
+                    </li>
+                    <li>
+                        <lucide-icon [name]="Phone" [size]="18"></lucide-icon>
+                        <a href="tel:+911234567890">+91 1234567890</a>
+                    </li>
+                    <li>
+                        <lucide-icon [name]="Mail" [size]="18"></lucide-icon>
+                        <a href="mailto:info@tejascarcare.com">info@tejascarcare.com</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; {{currentYear}} Tejas Car Care. All rights reserved.</p>
+            <div class="bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+</footer>

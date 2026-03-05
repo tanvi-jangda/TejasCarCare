@@ -1,0 +1,49 @@
+<header class="header">
+  <div class="top-bar">
+    <div class="container d-flex">
+      <div class="contact-info">
+        <span class="info-item">
+          <lucide-icon [name]="MapPin" [size]="16"></lucide-icon>
+          Pune, Maharashtra
+        </span>
+        <span class="info-item">
+          <lucide-icon [name]="Clock" [size]="16"></lucide-icon>
+          Mon - Sat: 9:00 AM - 8:00 PM
+        </span>
+      </div>
+      <div class="contact-cta">
+        <a href="tel:+911234567890" class="info-item">
+          <lucide-icon [name]="Phone" [size]="16"></lucide-icon>
+          +91 1234567890
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <nav class="navbar">
+    <div class="container d-flex">
+      <a routerLink="/" class="logo">
+        <lucide-icon [name]="Car" [size]="32" class="logo-icon"></lucide-icon>
+        <span class="logo-text">Tejas<span>CarCare</span></span>
+      </a>
+
+      <ul class="nav-links" [class.active]="isMenuOpen">
+        <li *ngFor="let link of navLinks">
+          <a [routerLink]="link.path" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" (click)="isMenuOpen = false">
+            {{link.label}}
+          </a>
+        </li>
+        <li class="mobile-only">
+          <a routerLink="/contact" class="btn btn-primary" (click)="isMenuOpen = false">Book Now</a>
+        </li>
+      </ul>
+
+      <div class="header-actions">
+        <a routerLink="/contact" class="btn btn-primary desktop-only">Book Service</a>
+        <button class="menu-toggle" (click)="toggleMenu()">
+          <lucide-icon [name]="isMenuOpen ? X : Menu" [size]="24"></lucide-icon>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>

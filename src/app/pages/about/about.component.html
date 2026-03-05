@@ -1,0 +1,72 @@
+<section class="about-hero">
+    <div class="container text-center">
+        <h1>About Tejas Car Care</h1>
+        <p>A legacy of excellence in automotive maintenance and repair since 2014.</p>
+    </div>
+</section>
+
+<section class="story-section">
+    <div class="container">
+        <div class="story-grid">
+            <div class="story-image">
+                <img src="https://images.unsplash.com/photo-1530046339160-ce3e5b0c7a2f?auto=format&fit=crop&q=80&w=800"
+                    alt="Garage Workshop">
+                <div class="experience-badge">
+                    <span class="years">10+</span>
+                    <span class="text">Years of Excellence</span>
+                </div>
+            </div>
+            <div class="story-content">
+                <span class="subtitle">Our Story</span>
+                <h2>Precision in Every Turn</h2>
+                <p>Founded in 2014 by a team of passionate automotive engineers, Tejas Car Care started with a simple
+                    mission: to provide Pune's car owners with a dealership-level service experience at affordable
+                    prices.</p>
+                <p>Over the last decade, we have grown from a small repair shop into a state-of-the-art service center
+                    equipped with the latest diagnostic tools and a team of certified master technicians.</p>
+
+                <div class="certifications">
+                    <h3>Our Certifications</h3>
+                    <ul>
+                        <li *ngFor="let cert of certifications">
+                            <lucide-icon [name]="CheckCircle" [size]="18"></lucide-icon>
+                            {{cert}}
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="values-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Values That Drive Us</h2>
+            <p>Our commitment to quality and integrity is what sets us apart.</p>
+        </div>
+        <div class="values-grid">
+            <div class="value-card" *ngFor="let val of values">
+                <div class="value-icon">
+                    <lucide-icon [name]="val.icon" [size]="32"></lucide-icon>
+                </div>
+                <h3>{{val.title}}</h3>
+                <p>{{val.desc}}</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-card">
+            <div class="cta-content">
+                <h2>Experience the Tejas Difference Today</h2>
+                <p>Join over 5,000 happy car owners who trust us with their vehicles.</p>
+            </div>
+            <div class="cta-action">
+                <a routerLink="/contact" class="btn btn-secondary btn-lg">Book an Appointment</a>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,51 @@
+<section class="services-hero">
+    <div class="container text-center">
+        <h1>Our Professional Services</h1>
+        <p>We provide a wide range of car care services tailored to your vehicle's needs. Quality and transparency
+            guaranteed.</p>
+    </div>
+</section>
+
+<section class="services-list">
+    <div class="container">
+        <div class="services-grid">
+            <div class="service-card" *ngFor="let service of services">
+                <div class="service-icon">
+                    <lucide-icon [name]="service.icon" [size]="40"></lucide-icon>
+                </div>
+                <div class="service-content">
+                    <h3>{{service.title}}</h3>
+                    <p>{{service.description}}</p>
+                    <div class="service-footer">
+                        <span class="price-tag">{{service.price}}</span>
+                        <a routerLink="/contact" class="link-btn">
+                            Book Now <lucide-icon [name]="ChevronRight" [size]="16"></lucide-icon>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="trust-features">
+    <div class="container">
+        <div class="features-grid">
+            <div class="feature-item">
+                <lucide-icon [name]="ShieldCheck" [size]="48"></lucide-icon>
+                <h4>Genuine Parts</h4>
+                <p>We only use high-quality, manufacturer-approved parts for all repairs.</p>
+            </div>
+            <div class="feature-item">
+                <lucide-icon [name]="Settings" [size]="48"></lucide-icon>
+                <h4>Modern Equipment</h4>
+                <p>Our garage is equipped with the latest diagnostic and repair tools.</p>
+            </div>
+            <div class="feature-item">
+                <lucide-icon [name]="Activity" [size]="48"></lucide-icon>
+                <h4>Expert Technicians</h4>
+                <p>Your vehicle is handled by certified mechanics with years of experience.</p>
+            </div>
+        </div>
+    </div>
+</section>

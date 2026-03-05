@@ -1,0 +1,81 @@
+<section class="contact-hero">
+    <div class="container text-center">
+        <h1>Contact Our Experts</h1>
+        <p>Have questions or need to book a service? Reach out to us and we'll be happy to help you with your car care
+            needs.</p>
+    </div>
+</section>
+
+<section class="contact-content">
+    <div class="container">
+        <div class="contact-grid">
+            <!-- Contact Details -->
+            <div class="contact-info-cards">
+                <div class="info-card" *ngFor="let item of contactInfo">
+                    <div class="icon-wrapper">
+                        <lucide-icon [name]="item.icon" [size]="24"></lucide-icon>
+                    </div>
+                    <div class="info-details">
+                        <h3>{{item.label}}</h3>
+                        <a [href]="item.link" target="_blank">{{item.value}}</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Booking Form -->
+            <div class="contact-form-wrapper">
+                <div class="form-header">
+                    <h2>Book an Appointment</h2>
+                    <p>Fill out the form below and we'll confirm your slot.</p>
+                </div>
+                <form (submit)="onSubmit($event)" class="booking-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" placeholder="+91 00000 00000" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Car Model</label>
+                        <input type="text" placeholder="e.g. Maruti Suzuki Swift" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Service Type</label>
+                        <select required>
+                            <option value="" disabled selected>Select a Service</option>
+                            <option value="general">General Servicing</option>
+                            <option value="engine">Engine Diagnostics</option>
+                            <option value="ac">AC Repair</option>
+                            <option value="brakes">Brake & Clutch</option>
+                            <option value="detailing">Detailing</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Message (Optional)</label>
+                        <textarea rows="4" placeholder="Tell us about your car's issue..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        Submit Booking Request <lucide-icon [name]="Send" [size]="18"></lucide-icon>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Map Section -->
+<section class="map-section">
+    <div class="container">
+        <div class="map-wrapper">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121059.0471115609!2d73.7898031!3d18.5204303!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bf2e67461101%3A0x828d43105d152ad7!2sPune%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1709665000000!5m2!1sen!2sin"
+                width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+</section>
